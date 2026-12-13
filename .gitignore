@@ -1,0 +1,16 @@
+# Dependencies & build output
+node_modules/
+out/
+dist/
+*.tsbuildinfo
+
+# Packaged extension files
+*.vsix
+
+# Generated VS Code API definitions
+vscode*.d.ts
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode-test/
